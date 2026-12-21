@@ -31,7 +31,7 @@ A compact breadboard power module that provides selectable **5 V** and **3.3 V**
 | 3.3 V regulator | STMicroelectronics LDL1117S33R |
 | Input fuse | 1206L050YR, 500 mA nominal hold current |
 | Transient protection | SMF6.0A TVS diode |
-| Supply filter | BLM21PG221SN1D ferrite bead |
+| Supply filter | BLM18PG121SN1D ferrite bead |
 | USB-C configuration | 5.1 kΩ pull-down on each CC pin |
 | Header pitch | 2.54 mm |
 | Design software | EasyEDA Pro |
