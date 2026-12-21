@@ -83,13 +83,11 @@ Component selection prioritises availability, low assembly cost and ease of hand
 
 The project is designed in EasyEDA Pro.
 
-<!-- Uncomment these links once the corresponding files are uploaded:
 - [EasyEDA project](hardware/breadboard-power-supply.epro)
 - [Circuit schematic (PDF)](hardware/schematic.pdf)
 - [Gerber files](manufacturing/gerbers.zip)
 - [Bill of materials](manufacturing/bom.csv)
 - [Component placement list](manufacturing/cpl.csv)
--->
 
 ## Testing status
 
